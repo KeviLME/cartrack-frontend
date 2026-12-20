@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 92" role="img" aria-label="Hatchback illustration">
+  <ellipse cx="80" cy="79" rx="64" ry="5" fill="#c4e6e0"/>
+  <path d="M28 49 L43 29 Q46 25 53 25 L102 25 Q109 25 114 31 L128 47 L29 49Z" fill="#6fc2b4"/>
+  <path d="M44 45 L54 30 L74 30 L74 45Z" fill="#eefaf7"/>
+  <path d="M79 30 L100 30 Q105 30 109 35 L117 45 L79 45Z" fill="#eefaf7"/>
+  <path d="M14 63 Q14 52 27 49 L128 46 Q144 47 147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 63Z" fill="#2f9e8f"/>
+  <path d="M14 60 L147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 60Z" fill="#258276"/>
+  <rect x="138" y="52" width="8" height="5" rx="2" fill="#ffd66e"/>
+  <rect x="15" y="53" width="7" height="5" rx="2" fill="#e4574f"/>
+  <circle cx="45" cy="66" r="13" fill="#17365d"/>
+  <circle cx="45" cy="66" r="5" fill="#ddf2ee"/>
+  <circle cx="109" cy="66" r="13" fill="#17365d"/>
+  <circle cx="109" cy="66" r="5" fill="#ddf2ee"/>
+</svg>

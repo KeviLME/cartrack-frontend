@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 92" role="img" aria-label="Convertible illustration">
+  <ellipse cx="80" cy="79" rx="64" ry="5" fill="#f6d3dc"/>
+  <path d="M96 48 L106 29 Q107 26 111 26 L114 26 L104 48Z" fill="#f2a7bc"/>
+  <path d="M100 45 L108 30 L111 30 L104 45Z" fill="#fff0f4"/>
+  <rect x="66" y="36" width="12" height="13" rx="5" fill="#8a4a63"/>
+  <rect x="82" y="36" width="12" height="13" rx="5" fill="#8a4a63"/>
+  <path d="M34 49 Q44 42 58 44 L64 48 L34 49Z" fill="#c74f73"/>
+  <path d="M14 63 Q14 52 28 49 L124 46 Q143 47 147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 63Z" fill="#e06a8a"/>
+  <path d="M14 60 L147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 60Z" fill="#c74f73"/>
+  <rect x="138" y="52" width="8" height="5" rx="2" fill="#ffd66e"/>
+  <rect x="15" y="53" width="7" height="5" rx="2" fill="#b73732"/>
+  <circle cx="45" cy="66" r="13" fill="#17365d"/>
+  <circle cx="45" cy="66" r="5" fill="#fbe3ea"/>
+  <circle cx="109" cy="66" r="13" fill="#17365d"/>
+  <circle cx="109" cy="66" r="5" fill="#fbe3ea"/>
+</svg>

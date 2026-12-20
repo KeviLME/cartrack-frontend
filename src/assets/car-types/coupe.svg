@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 92" role="img" aria-label="Coupe illustration">
+  <ellipse cx="80" cy="79" rx="64" ry="5" fill="#ddd3ee"/>
+  <path d="M36 49 L57 30 Q61 26 69 26 L91 26 Q101 26 111 37 L124 47 L37 49Z" fill="#a58fd6"/>
+  <path d="M52 45 L65 31 L82 31 L82 45Z" fill="#f3effc"/>
+  <path d="M87 31 L93 31 Q100 31 106 38 L113 45 L87 45Z" fill="#f3effc"/>
+  <path d="M14 63 Q14 52 28 49 L124 46 Q143 47 147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 63Z" fill="#8367c7"/>
+  <path d="M14 60 L147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 60Z" fill="#684da8"/>
+  <rect x="138" y="52" width="8" height="5" rx="2" fill="#ffd66e"/>
+  <rect x="15" y="53" width="7" height="5" rx="2" fill="#e4574f"/>
+  <circle cx="45" cy="66" r="13" fill="#17365d"/>
+  <circle cx="45" cy="66" r="5" fill="#e6def5"/>
+  <circle cx="109" cy="66" r="13" fill="#17365d"/>
+  <circle cx="109" cy="66" r="5" fill="#e6def5"/>
+</svg>

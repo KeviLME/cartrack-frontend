@@ -3,6 +3,11 @@ import { useState } from "react"
 import sedanImage from "../../../assets/car-types/sedan.svg"
 import suvImage from "../../../assets/car-types/suv.svg"
 import truckImage from "../../../assets/car-types/truck.svg"
+import coupeImage from "../../../assets/car-types/coupe.svg"
+import hatchbackImage from "../../../assets/car-types/hatchback.svg"
+import wagonImage from "../../../assets/car-types/wagon.svg"
+import convertibleImage from "../../../assets/car-types/convertible.svg"
+import vanImage from "../../../assets/car-types/van.svg"
 import toyotaImage from "../../../assets/brands/toyota.svg"
 import hondaImage from "../../../assets/brands/honda.svg"
 import fordImage from "../../../assets/brands/ford.svg"
@@ -38,7 +43,12 @@ export default function CardView(){
     const carTypes = [
         { id: 1, name: "Sedan", image: sedanImage },
         { id: 2, name: "SUV", image: suvImage },
-        { id: 3, name: "Truck", image: truckImage }
+        { id: 3, name: "Truck", image: truckImage },
+        { id: 4, name: "Coupe", image: coupeImage },
+        { id: 5, name: "Hatchback", image: hatchbackImage },
+        { id: 6, name: "Wagon", image: wagonImage },
+        { id: 7, name: "Convertible", image: convertibleImage },
+        { id: 8, name: "Van", image: vanImage }
     ]
     return (
         <>
