@@ -21,8 +21,25 @@ export default function MainPage() {
 
   useEffect(() => {
     try {
+      if (selectedCar === null) {
+        return
+      }
+
       setIsLoading(true)
       console.log("Selected Car Info:", selectedCar)
+
+      const brand = selectedCar.brand
+      const model = selectedCar.model
+      const year = selectedCar.year
+
+      async function fetchComplaints() {
+        const url = "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=" + encodeURIComponent(brand) + "&model=" + encodeURIComponent(model) + "&modelYear=" + encodeURIComponent(year)
+        const response = await fetch(url)
+        const data = await response.json()
+        console.log(data)
+      }
+
+      fetchComplaints()
     }
     catch (error) {
       console.error("Error logging selected car info:", error)
