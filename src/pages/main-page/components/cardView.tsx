@@ -41,14 +41,14 @@ export default function CardView(){
 
 
     const carTypes = [
-        { id: 1, name: "Sedan", image: sedanImage, color: "#dceef8" },
-        { id: 2, name: "SUV", image: suvImage, color: "#e0f0dc" },
-        { id: 3, name: "Truck", image: truckImage, color: "#fbe7d3" },
-        { id: 4, name: "Coupe", image: coupeImage, color: "#e7e1f7" },
-        { id: 5, name: "Hatchback", image: hatchbackImage, color: "#d9f0ee" },
-        { id: 6, name: "Wagon", image: wagonImage, color: "#f7ecd2" },
-        { id: 7, name: "Convertible", image: convertibleImage, color: "#fbe0e6" },
-        { id: 8, name: "Van", image: vanImage, color: "#dfe7f0" }
+        { id: 1, name: "Sedan", image: sedanImage, background_color: "#dceef8" },
+        { id: 2, name: "SUV", image: suvImage, background_color: "#e0f0dc" },
+        { id: 3, name: "Truck", image: truckImage, background_color: "#fbe7d3" },
+        { id: 4, name: "Coupe", image: coupeImage, background_color: "#e7e1f7" },
+        { id: 5, name: "Hatchback", image: hatchbackImage, background_color: "#d9f0ee" },
+        { id: 6, name: "Wagon", image: wagonImage, background_color: "#f7ecd2" },
+        { id: 7, name: "Convertible", image: convertibleImage, background_color: "#fbe0e6" },
+        { id: 8, name: "Van", image: vanImage, background_color: "#dfe7f0" }
     ]
     return (
         <>
