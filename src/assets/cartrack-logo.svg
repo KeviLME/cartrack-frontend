@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" role="img" aria-label="CarTrack">
-  <!-- Simple car icon in the same blue as the page buttons. -->
-  <g fill="#0b6bcb">
-    <path d="M8 34 L11 22 Q12 18 17 17 L22 16 L29 9 Q31 7 35 7 L45 7 Q49 7 52 10 L57 16 L62 17 Q66 18 66 22 L66 34 L60 34 A7 7 0 0 0 46 34 L28 34 A7 7 0 0 0 14 34 Z"/>
-    <circle cx="21" cy="34" r="5"/>
-    <circle cx="53" cy="34" r="5"/>
-  </g>
-  <!-- Car windows, cut out in white. -->
-  <g fill="#ffffff">
-    <path d="M25 16 L31 10 L36 10 L36 16 Z"/>
-    <path d="M39 10 L45 10 Q47 10 49 12 L52 16 L39 16 Z"/>
-    <circle cx="21" cy="34" r="2"/>
-    <circle cx="53" cy="34" r="2"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 48" role="img" aria-label="CarTrack">
+  <!-- Magnifying glass: pale blue lens, blue ring, navy handle. -->
+  <circle cx="22" cy="21" r="15" fill="#dceef8" stroke="#0b6bcb" stroke-width="4"/>
+  <line x1="33" y1="32" x2="44" y2="43" stroke="#17365d" stroke-width="5" stroke-linecap="round"/>
+  <!-- Small car inside the lens. -->
+  <path d="M14 25 L17 19 L27 19 L30 25 Z" fill="#0b6bcb"/>
+  <rect x="11" y="25" width="22" height="5" rx="2" fill="#17365d"/>
+  <circle cx="16" cy="31" r="2.6" fill="#17365d"/>
+  <circle cx="28" cy="31" r="2.6" fill="#17365d"/>
   <!-- App name. -->
-  <text x="74" y="32" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold">
-    <tspan fill="#222222">Car</tspan><tspan fill="#0b6bcb">Track</tspan>
+  <text x="54" y="32" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold">
+    <tspan fill="#17365d">Car</tspan><tspan fill="#0b6bcb">Track</tspan>
   </text>
 </svg>
