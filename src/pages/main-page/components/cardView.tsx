@@ -1,5 +1,5 @@
 import Card from "./card"
-import { useState } from "react"
+import { Fragment, useState } from "react"
 import { brands as brandsData } from "../../../data/brands"
 import { carTypes as carTypesData } from "../../../data/carTypes"
 import { models as modelsData } from "../../../data/models"
@@ -8,6 +8,8 @@ export default function CardView(){
 
     const [selectedCarType, setSelectedCarType] = useState<number | null>(null)
     const [selectedBrand, setSelectedBrand] = useState<number | null>(null)
+    const [selectedModel, setSelectedModel] = useState<number | null>(null)
+    const [selectedYear, setSelectedYear] = useState<number | null>(null)
     const [currentPage, setCurrentPage] = useState(0)
 
     const brands = brandsData
@@ -27,6 +29,50 @@ export default function CardView(){
     for (const carType of carTypes) {
         if (carType.id === selectedCarType) {
             selectedType = carType
+        }
+    }
+
+    // The selected model, so the year step can use its year ranges.
+    let selectedModelData = null
+    for (const model of models) {
+        if (model.id === selectedModel) {
+            selectedModelData = model
+        }
+    }
+
+    // Every year the selected model was sold, newest first.
+    const modelYears = []
+    if (selectedModelData) {
+        for (let rangeIndex = selectedModelData.year_ranges.length - 1; rangeIndex >= 0; rangeIndex--) {
+            const range = selectedModelData.year_ranges[rangeIndex]
+            for (let year = range[1]; year >= range[0]; year--) {
+                modelYears.push(year)
+            }
+        }
+    }
+
+    // Group the years by decade. Each decade gets its own card color.
+    const decades = [
+        { name: "2020s", firstYear: 2020, lastYear: 2029, background_color: "#dceef8" },
+        { name: "2010s", firstYear: 2010, lastYear: 2019, background_color: "#e0f0dc" },
+        { name: "2000s", firstYear: 2000, lastYear: 2009, background_color: "#fbe7d3" },
+        { name: "1990s", firstYear: 1990, lastYear: 1999, background_color: "#e7e1f7" }
+    ]
+
+    const decadeGroups = []
+    for (const decade of decades) {
+        const yearsInDecade = []
+        for (const year of modelYears) {
+            if (year >= decade.firstYear && year <= decade.lastYear) {
+                yearsInDecade.push(year)
+            }
+        }
+        if (yearsInDecade.length > 0) {
+            decadeGroups.push({
+                name: decade.name,
+                background_color: decade.background_color,
+                years: yearsInDecade
+            })
         }
     }
 
@@ -90,7 +136,32 @@ export default function CardView(){
 
             {currentPage === 2 && (
                 filteredModels.map((model) => (
-                    <Card key={model.id} brand={{ id: model.id, name: model.name, image: selectedType?.image ?? "", background_color: selectedType?.background_color }} setCurrentPage={setCurrentPage} currentPage={currentPage} />
+                    <Card key={model.id} brand={{ id: model.id, name: model.name, image: selectedType?.image ?? "", background_color: selectedType?.background_color }} setCurrentPage={setCurrentPage} currentPage={currentPage} onSelect={setSelectedModel} />
+                ))
+            )}
+
+            {currentPage === 3 && (
+                decadeGroups.map((decadeGroup) => (
+                    <Fragment key={decadeGroup.name}>
+                        <h2 className="col-span-full text-lg font-bold text-[#17365d]">
+                            {decadeGroup.name}
+                        </h2>
+                        {decadeGroup.years.map((year) => (
+                            <button
+                                key={year}
+                                type="button"
+                                aria-pressed={selectedYear === year}
+                                onClick={() => {
+                                    setSelectedYear(year)
+                                    setCurrentPage(4)
+                                }}
+                                className="aspect-[4/3] w-full cursor-pointer rounded-lg p-4 text-lg font-bold text-[#17365d] shadow-md transition-transform hover:-translate-y-1"
+                                style={{ backgroundColor: decadeGroup.background_color }}
+                            >
+                                {year}
+                            </button>
+                        ))}
+                    </Fragment>
                 ))
             )}
         </div>
