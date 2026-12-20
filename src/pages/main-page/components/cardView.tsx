@@ -52,9 +52,36 @@ export default function CardView(){
     ]
     return (
         <>
-        {/* somthign here so the user can see adn mayeb go back think in a bit */}
-        <div> 
-                
+        <div className="w-1/2 px-4">
+            <div className="relative flex border-b-2 border-gray-200">
+                <button
+                    type="button"
+                    onClick={() => setCurrentPage(0)}
+                    className={`flex-1 py-2 text-center ${currentPage === 0 ? "font-bold text-[#0b6bcb]" : currentPage > 0 ? "bg-[#e0f0dc] text-[#3f8446]" : "text-gray-400"}`}
+                >
+                    {currentPage > 0 && "✓ "}Type
+                </button>
+                <button
+                    type="button"
+                    onClick={() => setCurrentPage(1)}
+                    disabled={currentPage < 1}
+                    className={`flex-1 py-2 text-center ${currentPage === 1 ? "font-bold text-[#0b6bcb]" : currentPage > 1 ? "bg-[#e0f0dc] text-[#3f8446]" : "text-gray-400"}`}
+                >
+                    {currentPage > 1 && "✓ "}Brand
+                </button>
+                <button
+                    type="button"
+                    onClick={() => setCurrentPage(2)}
+                    disabled={currentPage < 2}
+                    className={`flex-1 py-2 text-center ${currentPage === 2 ? "font-bold text-[#0b6bcb]" : currentPage > 2 ? "bg-[#e0f0dc] text-[#3f8446]" : "text-gray-400"}`}
+                >
+                    {currentPage > 2 && "✓ "}Model
+                </button>
+                <div
+                    className="absolute -bottom-[2px] left-0 h-1 w-1/3 rounded bg-[#0b6bcb] transition-transform duration-300"
+                    style={{ transform: `translateX(${Math.min(currentPage, 2) * 100}%)` }}
+                />
+            </div>
         </div>
         <div className="w-1/2 rounded-lg p-4 grid grid-cols-2 gap-4 xl:grid-cols-4">
   
