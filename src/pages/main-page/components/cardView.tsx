@@ -58,9 +58,17 @@ export default function CardView(){
                 >
                     Model
                 </button>
+                <button
+                    type="button"
+                    onClick={() => setCurrentPage(3)}
+                    disabled={currentPage < 3}
+                    className={`relative flex-1 cursor-pointer disabled:cursor-default bg-transparent hover:bg-transparent py-2 text-center border-b-4 ${currentPage === 3 ? "text-[#0b6bcb] border-transparent" : currentPage > 3 ? "text-[#17365d] border-[#3f8446]" : "text-gray-400 border-transparent"}`}
+                >
+                    Year
+                </button>
                 <div
-                    className="absolute bottom-0 left-0 h-1 w-1/3 rounded bg-[#0b6bcb] transition-transform duration-300"
-                    style={{ transform: `translateX(${Math.min(currentPage, 2) * 100}%)` }}
+                    className="absolute bottom-0 left-0 h-1 w-1/4 rounded bg-[#0b6bcb] transition-transform duration-300"
+                    style={{ transform: `translateX(${Math.min(currentPage, 3) * 100}%)` }}
                 />
             </div>
         </div>
