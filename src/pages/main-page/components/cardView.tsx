@@ -18,6 +18,7 @@ export default function CardView(){
 
     const [selectedCarType, setSelectedCarType] = useState<number | null>(null)
     const [selectedBrand, setSelectedBrand] = useState<number | null>(null)
+    const [currentPage, setCurrentPage] = useState(0)
 
 
 
@@ -41,10 +42,24 @@ export default function CardView(){
     ]
     return (
         <>
-        <div className="w-1/2 rounded-lg p-4 grid grid-cols-3 gap-4 xl:grid-cols-4">
-            {carTypes.map((carType) => (
-                <Card key={carType.id} brand={carType} />
-            ))}
+        {/* somthign here so the user can see adn mayeb go back think in a bit */}
+        <div> 
+                
+        </div>
+        <div className="w-1/2 rounded-lg p-4 grid grid-cols-2 gap-4 xl:grid-cols-4">
+  
+
+            {currentPage === 0 && (
+                carTypes.map((carType) => (
+                    <Card key={carType.id} brand={carType} setCurrentPage={setCurrentPage} currentPage={currentPage} />
+                ))
+            )}
+
+            {currentPage === 1 && (
+                brands.map((brand) => (
+                    <Card key={brand.id} brand={brand} setCurrentPage={setCurrentPage} currentPage={currentPage} />
+                ))
+            )}
         </div>
         </>
     )

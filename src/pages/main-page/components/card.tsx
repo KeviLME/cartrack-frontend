@@ -7,15 +7,15 @@ type carInfo = {
 }
 
 
-export default function Card({ brand }: { brand: carInfo }){
+export default function Card({ brand, setCurrentPage, currentPage }: { brand: carInfo; setCurrentPage: (page: number) => void; currentPage: number }){
     return (
         <>
-        <div className="h-48 w-32 rounded-lg border border-gray-300 p-4 transition-transform hover:-translate-y-1">
+        <div className="h-48 w-32 rounded-lg border border-gray-300 p-4 shadow-md transition-transform hover:-translate-y-1" onClick={() => setCurrentPage(currentPage + 1)}>
             <div>
-
+                <img src={brand.image} alt={brand.name} className="h-24 w-full object-contain" />
             </div>
 
-            <div>
+            <div className="flex justify-center">
                 <h1 className="text-lg font-bold">{brand.name}</h1>
             </div>
         </div>
