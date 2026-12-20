@@ -4,58 +4,55 @@ import { useEffect, useState } from "react"
 import Banner from "./components/banner"
 import CardView from "./components/cardView"
 import Search from "./components/search"
-
-
-type selectedCarInfo = {
-    brand: string;
-    model: string;
-    year: string;
-}
-
+import type { selectedCarInfo } from "./types/carInfoType"
+import MainInfo from "./components/mainInfo"
 
 export default function MainPage() {
   const [selectedCar, setSelectedCar] = useState<selectedCarInfo | null>(null)
+  const [currentCarInfoFromApi, setCurrentCarInfoFromApi] = useState<any | null>(null)
   const [isLoading, setIsLoading] = useState(false)
   const [userSearchInput, setUserSearchInput] = useState('')
 
 
-  useEffect(() => {
+useEffect(() => {
+  if (selectedCar === null) {
+    return
+  }
+
+  const fetchCarDataFromApi = async () => {
+    setIsLoading(true)
+
     try {
-      if (selectedCar === null) {
-        return
+      const { brand, model, year } = selectedCar
+      const url =
+        "https://api.nhtsa.gov/complaints/complaintsByVehicle?" +
+        `make=${encodeURIComponent(brand)}&` +
+        `model=${encodeURIComponent(model)}&` +
+        `modelYear=${encodeURIComponent(year)}`
+
+      const response = await fetch(url)
+
+      if (!response.ok) {
+        throw new Error(`Request failed: ${response.status}`)
       }
 
-      setIsLoading(true)
-      console.log("Selected Car Info:", selectedCar)
-
-      const brand = selectedCar.brand
-      const model = selectedCar.model
-      const year = selectedCar.year
-
-      async function fetchComplaints() {
-        const url = "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=" + encodeURIComponent(brand) + "&model=" + encodeURIComponent(model) + "&modelYear=" + encodeURIComponent(year)
-        const response = await fetch(url)
-        const data = await response.json()
-        console.log(data)
-      }
-
-      fetchComplaints()
-    }
-    catch (error) {
-      console.error("Error logging selected car info:", error)
-    }finally {
+      const data = await response.json()
+      setCurrentCarInfoFromApi(data)
+      console.log(data)
+    } catch (error) {
+      console.error("Error fetching complaints:", error)
+    } finally {
       setIsLoading(false)
     }
-  },[selectedCar])
+  }
+
+  fetchCarDataFromApi()
+}, [selectedCar])
   
 
   return (
     <div className="flex flex-col items-center gap-4">
       <Banner></Banner>
-
-      {/* <div className="w-full ">
-        <Search userSearchInput={userSearchInput} setUserSearchInput={setUserSearchInput} />
-      </div> */}
 
         {!isLoading && !selectedCar && (
             <h1 className="text-2xl font-bold">
@@ -65,6 +62,10 @@ export default function MainPage() {
 
         {!isLoading && !selectedCar && (
           <CardView setSelectedCar={setSelectedCar}></CardView>
+        )}
+
+        {!isLoading && selectedCar && currentCarInfoFromApi && (
+          <MainInfo selectedCar={selectedCar} />
         )}
 
         {isLoading && (
