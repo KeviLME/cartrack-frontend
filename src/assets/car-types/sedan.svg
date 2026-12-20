@@ -1,12 +1,14 @@
-<!-- Sedan: simple side-profile silhouette for CarTrack cards. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="Sedan">
-  <!-- Body -->
-  <path d="M8 42 L18 30 Q30 26 42 25 L54 15 Q58 12 66 12 L80 12 Q88 12 94 20 L104 27 Q112 30 112 38 L112 42 Q112 45 108 45 L100 45 A9 9 0 0 0 82 45 L46 45 A9 9 0 0 0 28 45 L12 45 Q8 45 8 42 Z" fill="#0b6bcb"/>
-  <!-- Window -->
-  <path d="M56 24 L64 16 L78 16 Q84 16 88 24 Z" fill="#dbeafe"/>
-  <!-- Wheels -->
-  <circle cx="37" cy="45" r="8" fill="#222222"/>
-  <circle cx="37" cy="45" r="3.5" fill="#d1d5db"/>
-  <circle cx="91" cy="45" r="8" fill="#222222"/>
-  <circle cx="91" cy="45" r="3.5" fill="#d1d5db"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 92" role="img" aria-label="Sedan illustration">
+  <ellipse cx="80" cy="79" rx="64" ry="5" fill="#b9d9ea"/>
+  <path d="M42 49 L58 31 Q61 27 68 27 L97 27 Q105 27 111 34 L122 46 L43 49Z" fill="#79b6dc"/>
+  <path d="M57 45 L67 32 L80 32 L80 45Z" fill="#eef8fd"/>
+  <path d="M85 32 L97 32 Q102 32 106 37 L113 45 L85 45Z" fill="#eef8fd"/>
+  <path d="M14 63 Q14 52 27 49 L124 46 Q143 47 147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 63Z" fill="#287cbd"/>
+  <path d="M14 60 L147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 60Z" fill="#1d639b"/>
+  <rect x="138" y="52" width="8" height="5" rx="2" fill="#ffd66e"/>
+  <rect x="15" y="53" width="7" height="5" rx="2" fill="#e4574f"/>
+  <circle cx="45" cy="66" r="13" fill="#17365d"/>
+  <circle cx="45" cy="66" r="5" fill="#dceef8"/>
+  <circle cx="109" cy="66" r="13" fill="#17365d"/>
+  <circle cx="109" cy="66" r="5" fill="#dceef8"/>
 </svg>

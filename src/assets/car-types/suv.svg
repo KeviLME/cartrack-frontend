@@ -1,12 +1,14 @@
-<!-- SUV: simple side-profile silhouette for CarTrack cards. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="SUV">
-  <!-- Body -->
-  <path d="M10 42 L14 24 Q15 18 22 17 L34 15 L44 8 Q47 6 52 6 L88 6 Q96 6 100 14 L108 26 Q112 30 112 38 L112 42 Q112 45 108 45 L100 45 A9 9 0 0 0 82 45 L46 45 A9 9 0 0 0 28 45 L14 45 Q10 45 10 42 Z" fill="#0b6bcb"/>
-  <!-- Window -->
-  <path d="M48 15 L54 10 L86 10 Q92 10 95 15 Z" fill="#dbeafe"/>
-  <!-- Wheels -->
-  <circle cx="37" cy="45" r="8" fill="#222222"/>
-  <circle cx="37" cy="45" r="3.5" fill="#d1d5db"/>
-  <circle cx="91" cy="45" r="8" fill="#222222"/>
-  <circle cx="91" cy="45" r="3.5" fill="#d1d5db"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 92" role="img" aria-label="SUV illustration">
+  <ellipse cx="80" cy="79" rx="64" ry="5" fill="#bfdcc0"/>
+  <path d="M27 50 L34 28 Q35 23 42 23 L104 23 Q111 23 116 29 L130 46 L28 50Z" fill="#82bd7d"/>
+  <path d="M42 45 L47 29 L70 29 L70 45Z" fill="#f2fbf0"/>
+  <path d="M76 29 L101 29 Q106 29 110 34 L118 45 L76 45Z" fill="#f2fbf0"/>
+  <path d="M14 64 Q14 51 28 49 L130 46 Q145 47 147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 64Z" fill="#4f9d55"/>
+  <path d="M14 60 L147 57 Q148 65 140 65 L126 65 A17 17 0 0 0 92 65 L62 65 A17 17 0 0 0 28 65 L20 65 Q14 65 14 60Z" fill="#3f8446"/>
+  <rect x="138" y="52" width="8" height="5" rx="2" fill="#ffd66e"/>
+  <rect x="15" y="53" width="7" height="5" rx="2" fill="#e4574f"/>
+  <circle cx="45" cy="66" r="13" fill="#17365d"/>
+  <circle cx="45" cy="66" r="5" fill="#e0f0dc"/>
+  <circle cx="109" cy="66" r="13" fill="#17365d"/>
+  <circle cx="109" cy="66" r="5" fill="#e0f0dc"/>
 </svg>
