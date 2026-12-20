@@ -41,7 +41,6 @@ a:hover {
 button {
   font-family: inherit;
   font-size: 16px;
-  cursor: pointer;
 }
 
 /* Text inputs: plain border, same font as the page. */
