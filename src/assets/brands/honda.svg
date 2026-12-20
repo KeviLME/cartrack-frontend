@@ -1,0 +1,7 @@
+<!-- Honda: simple text badge for CarTrack cards (not official logo artwork). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="Honda">
+  <!-- Mark -->
+  <rect x="45" y="8" width="30" height="24" rx="4" fill="none" stroke="#cc0000" stroke-width="3"/><path d="M54 13 L54 27 M66 13 L66 27 M54 20 L66 20" stroke="#cc0000" stroke-width="3.5" fill="none"/>
+  <!-- Name -->
+  <text x="60" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#222222">Honda</text>
+</svg>

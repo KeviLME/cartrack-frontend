@@ -1,0 +1,7 @@
+<!-- Hyundai: simple text badge for CarTrack cards (not official logo artwork). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="Hyundai">
+  <!-- Mark -->
+  <ellipse cx="60" cy="20" rx="20" ry="12" fill="none" stroke="#002c5f" stroke-width="3"/><path d="M52 12 L56 28 M64 12 L68 28 M54 20 L66 20" stroke="#002c5f" stroke-width="3" fill="none" transform="skewX(-8) translate(4 0)"/>
+  <!-- Name -->
+  <text x="60" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#222222">Hyundai</text>
+</svg>

@@ -1,0 +1,12 @@
+<!-- SUV: simple side-profile silhouette for CarTrack cards. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="SUV">
+  <!-- Body -->
+  <path d="M10 42 L14 24 Q15 18 22 17 L34 15 L44 8 Q47 6 52 6 L88 6 Q96 6 100 14 L108 26 Q112 30 112 38 L112 42 Q112 45 108 45 L100 45 A9 9 0 0 0 82 45 L46 45 A9 9 0 0 0 28 45 L14 45 Q10 45 10 42 Z" fill="#0b6bcb"/>
+  <!-- Window -->
+  <path d="M48 15 L54 10 L86 10 Q92 10 95 15 Z" fill="#dbeafe"/>
+  <!-- Wheels -->
+  <circle cx="37" cy="45" r="8" fill="#222222"/>
+  <circle cx="37" cy="45" r="3.5" fill="#d1d5db"/>
+  <circle cx="91" cy="45" r="8" fill="#222222"/>
+  <circle cx="91" cy="45" r="3.5" fill="#d1d5db"/>
+</svg>

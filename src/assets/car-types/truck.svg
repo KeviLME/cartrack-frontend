@@ -1,0 +1,12 @@
+<!-- Truck: simple side-profile silhouette for CarTrack cards. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" role="img" aria-label="Truck">
+  <!-- Body -->
+  <path d="M6 42 L6 28 Q6 24 10 24 L42 24 L52 12 Q54 9 58 9 L76 9 Q80 9 82 13 L86 24 L108 27 Q114 28 114 35 L114 42 Q114 45 110 45 L101 45 A9 9 0 0 0 83 45 L47 45 A9 9 0 0 0 29 45 L10 45 Q6 45 6 42 Z" fill="#0b6bcb"/>
+  <!-- Window -->
+  <path d="M54 23 L60 14 L74 14 Q77 14 79 23 Z" fill="#dbeafe"/>
+  <!-- Wheels -->
+  <circle cx="37" cy="45" r="8" fill="#222222"/>
+  <circle cx="37" cy="45" r="3.5" fill="#d1d5db"/>
+  <circle cx="91" cy="45" r="8" fill="#222222"/>
+  <circle cx="91" cy="45" r="3.5" fill="#d1d5db"/>
+</svg>
