@@ -8,6 +8,7 @@ export default function CardView(){
 
     const [selectedCarType, setSelectedCarType] = useState<number | null>(null)
     const [selectedBrand, setSelectedBrand] = useState<number | null>(null)
+    const [selectedModel, setSelectedModel] = useState<number | null>(null)
     const [currentPage, setCurrentPage] = useState(0)
 
     const brands = brandsData
