@@ -53,32 +53,33 @@ export default function CardView(){
     return (
         <>
         <div className="w-1/2 px-4">
-            <div className="relative flex border-b-2 border-gray-200">
+            <div className="relative flex">
+                <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gray-200" />
                 <button
                     type="button"
                     onClick={() => setCurrentPage(0)}
-                    className={`flex-1 py-2 text-center ${currentPage === 0 ? "font-bold text-[#0b6bcb]" : currentPage > 0 ? "bg-[#e0f0dc] text-[#3f8446]" : "text-gray-400"}`}
+                    className={`relative flex-1 bg-transparent hover:bg-transparent py-2 text-center border-b-4 ${currentPage === 0 ? "text-[#0b6bcb] border-transparent" : "text-[#17365d] border-[#3f8446]"}`}
                 >
-                    {currentPage > 0 && "✓ "}Type
+                    Type
                 </button>
                 <button
                     type="button"
                     onClick={() => setCurrentPage(1)}
                     disabled={currentPage < 1}
-                    className={`flex-1 py-2 text-center ${currentPage === 1 ? "font-bold text-[#0b6bcb]" : currentPage > 1 ? "bg-[#e0f0dc] text-[#3f8446]" : "text-gray-400"}`}
+                    className={`relative flex-1 bg-transparent hover:bg-transparent py-2 text-center border-b-4 ${currentPage === 1 ? "text-[#0b6bcb] border-transparent" : currentPage > 1 ? "text-[#17365d] border-[#3f8446]" : "text-gray-400 border-transparent"}`}
                 >
-                    {currentPage > 1 && "✓ "}Brand
+                    Brand
                 </button>
                 <button
                     type="button"
                     onClick={() => setCurrentPage(2)}
                     disabled={currentPage < 2}
-                    className={`flex-1 py-2 text-center ${currentPage === 2 ? "font-bold text-[#0b6bcb]" : currentPage > 2 ? "bg-[#e0f0dc] text-[#3f8446]" : "text-gray-400"}`}
+                    className={`relative flex-1 bg-transparent hover:bg-transparent py-2 text-center border-b-4 ${currentPage === 2 ? "text-[#0b6bcb] border-transparent" : currentPage > 2 ? "text-[#17365d] border-[#3f8446]" : "text-gray-400 border-transparent"}`}
                 >
-                    {currentPage > 2 && "✓ "}Model
+                    Model
                 </button>
                 <div
-                    className="absolute -bottom-[2px] left-0 h-1 w-1/3 rounded bg-[#0b6bcb] transition-transform duration-300"
+                    className="absolute bottom-0 left-0 h-1 w-1/3 rounded bg-[#0b6bcb] transition-transform duration-300"
                     style={{ transform: `translateX(${Math.min(currentPage, 2) * 100}%)` }}
                 />
             </div>
