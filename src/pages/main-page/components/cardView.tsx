@@ -148,7 +148,7 @@ export default function CardView({setSelectedCar}: { setSelectedCar: (carInfo: s
                 />
             </div>
         </div>
-        <div className="mx-auto w-full max-w-3xl px-4 grid grid-cols-2 place-items-center gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="hide-scrollbar mx-auto grid h-[calc(100vh-12rem)] w-full max-w-3xl content-start grid-cols-2 place-items-center gap-3 overflow-y-auto px-4 sm:grid-cols-3 lg:max-w-5xl lg:grid-cols-4">
   
             {currentPage === 0 && (
                 brands.map((brand) => (
