@@ -19,7 +19,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
 
     return (
         <>
-        <div className="flex h-screen w-full flex-col p-6 ">
+        <div className="flex h-screen w-full flex-col bg-[#eef3f8] p-6">
             <div className="flex h-1/2 w-full items-center gap-4">
 
                 {/* car image here */}
