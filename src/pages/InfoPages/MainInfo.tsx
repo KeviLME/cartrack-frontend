@@ -23,7 +23,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
             <div className="flex h-1/2 w-full items-center gap-4">
 
                 {/* car image here */}
-                <div className="flex h-full w-1/2 items-center justify-center rounded-lg shadow-lg">
+                <div className="flex h-full w-1/2 items-center justify-center rounded-lg bg-white shadow-lg">
                     <img
                         src={sedanImage}
                         alt="Sedan"
@@ -33,7 +33,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
 
 
                 {/* side section with swappign components */}
-                <div className="h-full w-1/2 rounded-lg shadow-lg p-4">
+                <div className="h-full w-1/2 rounded-lg bg-white shadow-lg p-4">
                     <div className="mb-2 flex items-center gap-2">
                         <button className="rounded-full bg-blue-100 px-2 py-1 text-base font-bold text-blue-700 transition hover:bg-blue-200">Top Issues</button>
                         <button className="rounded-full bg-blue-100 px-2 py-1 text-base font-bold text-blue-700 transition hover:bg-blue-200">Top Issues</button>
@@ -96,7 +96,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
             </div>
 
 
-            <div className="h-1/2 w-full mt-10 rounded-lg shadow-lg">
+            <div className="h-1/2 w-full mt-10 rounded-lg bg-white shadow-lg">
                 <h1>{AISummery?.summary}</h1>
 
             </div>
