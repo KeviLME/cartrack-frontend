@@ -19,11 +19,11 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
 
     return (
         <>
-        <div className="flex h-screen w-full flex-col outline outline-1 outline-gray-300">
-            <div className="flex h-1/2 w-full items-center">
+        <div className="flex h-screen w-full flex-col p-6 outline outline-1 outline-gray-300">
+            <div className="flex h-1/2 w-full items-center gap-4">
 
                 {/* car image here */}
-                <div className="flex w-1/2 items-center justify-center">
+                <div className="flex h-full w-1/2 items-center justify-center rounded-lg shadow-lg">
                     <img
                         src={sedanImage}
                         alt="Sedan"
@@ -33,13 +33,21 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
 
 
                 {/* side section with swappign components */}
-                <div className="h-full w-1/2 outline outline-1 outline-gray-300">
+                <div className="h-full w-1/2 rounded-lg shadow-lg p-4">
+                    <div>
+                        <button>Problem BRAKEDOWN</button>
+                    </div>
+                    
                     {currentComponent === 0  && (
-                        <div className="flex h-full flex-col gap-4 p-4">
-                            <h1 className="text-2xl font-bold">Total Complaints {RegularCarInfo?.results.totalComplaints}</h1>
+                        <div className="flex h-full flex-col gap-4">
+                            <div> 
+                                <h1 className="text-2xl font-bold">What owners report</h1>
+                                <p className="text-gray-600">{selectedCar?.year} {selectedCar?.brand} {selectedCar?.model} - {RegularCarInfo?.results.totalComplaints} complaints</p>
+                            </div>
+
                             <div className="flex h-full flex-col justify-evenly">
                                 <div>
-                                    <p>Crash: {Math.round(RegularCarInfo?.results.crashPercentage ?? 0)}%</p>
+                                    <p className="font-bold">Crash: {Math.round(RegularCarInfo?.results.crashPercentage ?? 0)}%</p>
                                     <div className="h-3 w-full overflow-hidden rounded-full bg-gray-200">
                                         <div
                                             className="h-full bg-blue-600"
@@ -49,7 +57,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
                                 </div>
 
                                 <div>
-                                    <p>Fire: {Math.round(RegularCarInfo?.results.firePercentage ?? 0)}%</p>
+                                    <p className="font-bold">Fire: {Math.round(RegularCarInfo?.results.firePercentage ?? 0)}%</p>
                                     <div className="h-3 w-full overflow-hidden rounded-full bg-gray-200">
                                         <div
                                             className="h-full bg-orange-600"
@@ -59,7 +67,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
                                 </div>
 
                                 <div>
-                                    <p>Injuries: {currentInjuryPercentage}%</p>
+                                    <p className="font-bold">Injuries: {currentInjuryPercentage}%</p>
                                     <div className="h-3 w-full overflow-hidden rounded-full bg-gray-200">
                                         <div
                                             className="h-full bg-yellow-600"
@@ -69,7 +77,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
                                 </div>
 
                                 <div>
-                                    <p>Deaths: {currentDeathPercentage}%</p>
+                                    <p className="font-bold">Deaths: {currentDeathPercentage}%</p>
                                     <div className="h-3 w-full overflow-hidden rounded-full bg-gray-200">
                                         <div
                                             className="h-full bg-red-600"
@@ -85,7 +93,7 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
             </div>
 
 
-            <div className="h-1/2 w-full">
+            <div className="h-1/2 w-full mt-5">
                 <h1>{AISummery?.summary}</h1>
 
             </div>
