@@ -108,7 +108,7 @@ export default function CardView({setSelectedCar}: { setSelectedCar: (carInfo: s
 
     return (
         <>
-        <div className="w-1/2 px-4">
+        <div className="mx-auto w-full max-w-3xl px-4 lg:max-w-5xl">
             <div className="relative flex">
                 <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gray-200" />
                 <button
