@@ -34,8 +34,8 @@ export default function MainInfo({ selectedCar, RegularCarInfo, AISummery }: { s
 
                 {/* side section with swappign components */}
                 <div className="h-full w-1/2 rounded-lg shadow-lg p-4">
-                    <div>
-                        <button>Problem BRAKEDOWN</button>
+                    <div className="mb-2">
+                        <button className="rounded-full bg-blue-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-blue-700 transition hover:bg-blue-200">Top Issues</button>
                     </div>
                     
                     {currentComponent === 0  && (
